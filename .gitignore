@@ -1,0 +1,89 @@
+# ==============================
+# BlotQuant-DLM .gitignore
+# ==============================
+
+# ----- IDE & Editors -----
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ----- Dependencies -----
+node_modules/
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ----- Python -----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+.eggs/
+*.egg
+.ipynb_checkpoints/
+
+# ----- Frontend Builds -----
+dist/
+/build
+/out/
+/.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# ----- Environment & Secrets -----
+.env
+.env.*
+*.env
+*token.json*
+*credentials.json*
+*.pem
+*.key
+
+# ----- Runtime Data (user uploads & DB) -----
+data/uploads/
+data/db/
+
+# ----- Logs -----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dump.rdb
+
+# ----- OS Files -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Archives -----
+*.zip
+*.tar.gz
+*.tar
+*.tgz
+*.deb
+*.dylib
+
+# ----- Build Caches -----
+.cache/
+*.pack
+
+# ----- Testing & Coverage -----
+/coverage
+
+# ----- Deployment -----
+.vercel
+
+# ----- Misc (cleaned up stale entries) -----
+chainlit.md
+.chainlit
+.ac
